@@ -1,0 +1,83 @@
+apply plugin: 'com.android.application'
+
+android {
+    //TODO: 2023-01-02
+    signingConfigs {
+        debug {
+            storeFile file('G:\\Jh_work\\签名证书\\lckj.jks')
+            storePassword 'lckj20210302#'
+            keyAlias 'key0'
+            keyPassword 'lckj20210302#'
+        }
+        release{
+            storeFile file('G:\\Jh_work\\签名证书\\lckj.jks')
+            storePassword 'lckj20210302#'
+            keyAlias 'key0'
+            keyPassword 'lckj20210302#'
+        }
+    }
+    //TODO: END
+
+    namespace "com.example.idreader"
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+    compileSdkVersion 28
+
+    defaultConfig {
+        applicationId "com.example.administrator.sdtdemo"
+        minSdkVersion 21
+        targetSdkVersion 28
+        versionCode 2
+        versionName "1.0.10"
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+
+//        ndk {
+//            abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64', 'armeabi'
+//        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    android.applicationVariants.all {
+        variant ->
+            variant.outputs.all {
+                outputFileName = "IDReader_U9000_${versionName}_${releaseTime()}_release.apk"
+            }
+    }
+
+//    sourceSets {
+//        main {
+//            jniLibs.srcDirs = ['libs']
+//        }
+//    }
+//    sourceSets {
+//        main {
+//            jniLibs.srcDirs = ['libs']
+//        }
+//    }
+}
+
+static def releaseTime() {
+    return new Date().format("yyyyMMdd", TimeZone.getTimeZone("UTC"))
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'com.android.support.constraint:constraint-layout:1.1.0'
+    implementation files('libs\\LcIdCard.jar')
+
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'com.android.support.test:runner:1.0.1'
+    androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.1'
+    implementation 'com.android.support:appcompat-v7:28.0.0'
+    
+    // 如果有Mifare相关库，可以添加如下依赖
+    // implementation files('libs\\zkandroidmifare.jar')
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stdTitle1">the People\'s Republic of China</string>
+    <string name="stdTitle2">Resident ID card</string>
+    <string name="app_name">IdRead</string>
+    <string name="sdtname">Name:</string>
+    <string name="sdtsex">Sex:</string>
+    <string name="sdtnation">National:</string>
+    <string name="sdtbirthday">Birth:</string>
+    <string name="sdtaddress">Address:</string>
+    <string name="sdtpidno">Card Id:</string>
+    <string name="sdtgrantdept">Agencies:</string>
+    <string name="sdtuserlife">Use Time:</string>
+    <string name="sdtreadcard">Read Card</string>
+    <string name="sdtcyreadcard">Cycle Read</string>
+    <string name="stopcycle">Stop Cycle</string>
+    <string name="sdtexit">Exit</string>
+    <string name="sdtstatus">State:</string>
+    <string name="pid_message">Information </string>
+    <string-array name="pid_array"></string-array>
+    <string name="read_card">Card reading failed</string>
+    <string name="read_card_fail">Card reading failed, error code</string>
+    <string name="error_info">Error message</string>
+    <string name="error_code">Internal error code</string>
+    <string name="connect_fail">Connection device failed, error code</string>
+    <string name="close_fail">Device shutdown failed, error code</string>
+    <string name="idreader_state">Ready</string>
+    <string name="txt_time">Time: </string>
+    <string name="txt_home">Home</string>
+    <string name="toast_operation_info">Your operation is too frequent</string>
+    <string name="toast_cycle_info">The loop task is currently being executed. Please stop the loop first.</string>
+    <string name="app_set_about">About</string>
+    <string name="about_scan_version">Version： </string>
+
+</resources>

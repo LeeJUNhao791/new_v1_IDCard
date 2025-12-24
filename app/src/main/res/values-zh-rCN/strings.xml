@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stdTitle1">中华人民共和国</string>
+    <string name="stdTitle2">居民身份证</string>
+    <string name="app_name">身份识别</string>
+    <string name="sdtname">姓名:</string>
+    <string name="sdtsex">性别:</string>
+    <string name="sdtnation">民族:</string>
+    <string name="sdtbirthday">出生:</string>
+    <string name="sdtaddress">住址:</string>
+    <string name="sdtpidno">身份号码:</string>
+    <string name="sdtgrantdept">发证机关:</string>
+    <string name="sdtuserlife">有效期限:</string>
+    <string name="sdtreadcard">读卡</string>
+    <string name="sdtcyreadcard">循环读卡</string>
+    <string name="stopcycle">停止读卡</string>
+    <string name="sdtexit">退出</string>
+    <string name="sdtstatus">状态:</string>
+    <string name="pid_message">信息 </string>
+    <string-array name="pid_array"></string-array>
+    <string name="read_card">读卡失败</string>
+    <string name="read_card_fail">读卡失败, 错误码</string>
+    <string name="error_info">错误信息</string>
+    <string name="error_code">内部错误码</string>
+    <string name="connect_fail">连接设备失败, 错误码</string>
+    <string name="close_fail">关闭设备失败, 错误码</string>
+    <string name="idreader_state">就绪</string>
+    <string name="toast_operation_info">您的操作过于频繁</string>
+    <string name="toast_cycle_info">当前正在执行循环任务,请先停止循环。</string>
+    <string name="txt_time">读卡时间: </string>
+    <string name="txt_home">首页</string>
+    <string name="app_set_about">关于</string>
+    <string name="about_scan_version">版本： </string>
+
+</resources>
